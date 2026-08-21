@@ -11,7 +11,7 @@
 
 **An immersive, developer-first personal portfolio designed as a fully functional POSIX-style terminal interface built with Next.js 14, TypeScript, Tailwind CSS, and Framer Motion.**
 
-[Live Demo](#) • [Explore Projects](#-featured-projects) • [Terminal Commands](#-terminal-command-manual) • [Contact](#-contact--connect)
+[Live Demo](https://mandar-portfolio-zeta.vercel.app/) • [Explore Projects](#-featured-projects) • [Terminal Commands](#-terminal-command-manual) • [Contact](#-contact--connect)
 
 </div>
 
