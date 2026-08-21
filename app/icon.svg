@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg width="65" height="90" version="1.1" viewBox="0 0 17.198 23.813" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+ <metadata>
+  <rdf:RDF>
+   <cc:Work rdf:about="">
+    <dc:format>image/svg+xml</dc:format>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title/>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <g transform="translate(0 -273.19)" stroke="#000">
+  <path d="m6.8482 296.14c1.3229-2.6458 1.3229-5.2917 1.3229-5.2917v-10.583s0-2.6458 1.3229-5.2917" fill="none" stroke-width="1.0583"/>
+  <g>
+   <circle cx="10.067" cy="275.3" r=".66146" stroke-width="1.0583"/>
+   <circle cx="6.2754" cy="295.81" r=".66146" stroke-width="1.0583"/>
+   <path d="m0.23365 278.94 1.9844 3.3073v9.2604h-1.3229v0.66146h11.906c1.8266 0 3.3073-1.4807 3.3073-3.3073 0-1.8266-1.4807-3.3073-3.3073-3.3073-0.21982 1e-3 -0.43898 0.0241-0.65422 0.0687l-0.01395-0.13746c1.5418-0.31139 2.651-1.6656 2.6526-3.2386 0-1.8266-1.4807-3.3073-3.3073-3.3073zm5.2917 1.9844h6.5154c0.36645 0 0.66146 0.29501 0.66146 0.66145v2.3151c0 0.36645-0.29501 0.66146-0.66146 0.66146h-6.5154c-0.36645 0-0.66146-0.29501-0.66146-0.66146v-2.3151c0-0.36644 0.29501-0.66145 0.66146-0.66145zm0 5.6224h7.8714c0.36645 0 0.66146 0.29501 0.66146 0.66146v3.638c0 0.36645-0.29501 0.66146-0.66146 0.66146h-7.8714c-0.36645 0-0.66146-0.29501-0.66146-0.66146v-3.638c0-0.36645 0.29501-0.66146 0.66146-0.66146z" stroke-width=".26458"/>
+  </g>
+ </g>
+</svg>
