@@ -35,6 +35,11 @@ export function ProjectDetails({ project }: { project: Project }) {
           project
         </p>
         <h2 className="text-2xl leading-tight text-text">{project.name}</h2>
+        {project.status && (
+          <p className="text-xs uppercase tracking-[0.18em] text-amber">
+            status: {project.status}
+          </p>
+        )}
         <p className="text-muted">{project.problem}</p>
       </header>
 

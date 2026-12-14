@@ -131,15 +131,28 @@ export function handleLocalMortyQuery(
     query === "mandar"
   ) {
     const bioAnswers = [
-      "Uhh, yeah, Mandar's a backend developer. He works with FastAPI, Django and Python, and does AI/ML and 3D stuff, which is, honestly, a lot of shit to keep track of.",
-      "Okay, umm, imagine you need someone to make the stuff behind the website actually do things.\n\nThat's kind of Mandar's territory.\n\nPython, APIs, FastAPI, Django, AI... that whole pile of stuff.",
-      "Oh my God.\n\nPython.\nFastAPI.\nDjango.\nBackend systems.\nAI/ML.\n\nThat's the answer. It's been the answer. Why are we doing this?",
-      "It's still Mandar, you dumb fuck.\n\nHe writes Python backend code, makes APIs with FastAPI and Django, hooks up AI models, and somehow keeps the whole machine from exploding.\n\nYou've asked me multiple times. The answer did not evolve.",
+      "Uhh, yeah, Mandar works with Python and Rust, building backend systems, APIs, terminal tools, and AI/ML projects. There's also some 3D work, which is, honestly, a lot of shit to keep track of.",
+      "Okay, umm, imagine you need someone to make the stuff behind the website actually do things.\n\nThat's kind of Mandar's territory.\n\nPython, Rust, APIs, FastAPI, Django, terminal tools, AI... that whole pile of stuff.",
+      "Oh my God.\n\nPython.\nRust.\nFastAPI.\nDjango.\nBackend systems.\nAI/ML.\n\nThat's the answer. It's been the answer. Why are we doing this?",
+      "It's still Mandar, you dumb fuck.\n\nHe builds with Python and Rust, makes APIs with FastAPI and Django, hooks up AI models, and somehow keeps the whole machine from exploding.\n\nYou've asked me multiple times. The answer did not evolve.",
     ];
     return bioAnswers[Math.min(repetitionCount, bioAnswers.length - 1)] ?? bioAnswers[0];
   }
 
   // B. Skills / Technologies / Backend / Python
+  const isSpecificRustProjectQuery = [
+    "fein",
+    "http-server",
+    "http server",
+    "reck",
+    "webhook",
+    "traffic inspector",
+    "rust-development",
+    "rust development",
+    "snake",
+    "termix",
+  ].some((term) => query.includes(term));
+
   if (
     query.includes("skill") ||
     query.includes("technolog") ||
@@ -149,8 +162,13 @@ export function handleLocalMortyQuery(
     query.includes("tools") ||
     query.includes("framework") ||
     query.includes("backend") ||
-    query.includes("python")
+    query.includes("python") ||
+    (query.includes("rust") && !isSpecificRustProjectQuery)
   ) {
+    if (query.includes("rust")) {
+      return "Uhh, Mandar's Rust projects include fein, a terminal music player; a small educational HTTP server; reck, an early prototype that does not yet forward or capture traffic; and separate Snake and Termix learning experiments.";
+    }
+
     if (query.includes("does mandar know python") || query.includes("is mandar a backend developer")) {
       return "Nope. The entire portfolio is written in interpretive dance.\n\nYeah, dude. He's a backend developer. He works with Python, FastAPI, Django, PostgreSQL, and AI/ML.";
     }
@@ -160,15 +178,36 @@ export function handleLocalMortyQuery(
     }
 
     const skillAnswers = [
-      "Uhh, yeah, Mandar's strongest area is backend development. He's especially focused on Python, FastAPI and Django, and, umm, he also mixes AI into a lot of his work (like LangGraph, PyTorch, and Hugging Face). Plus PostgreSQL and SQLite for databases.",
-      "Uhh, basically... backend stuff.\n\nPython.\nFastAPI.\nDjango.\nPostgreSQL.\nAI things.\n\nYou know... computers doing computer things.",
-      "Oh my God.\n\nPython.\nFastAPI.\nDjango.\nBackend systems.\nAI/ML.\n\nThat's what he's good at. Why are we arguing about this?",
-      "It's still Python and FastAPI, you dumb fuck.\n\nFastAPI does API stuff. Django exists. AI happens. Mandar makes all of it work together.\n\nThe entire stack hasn't magically mutated in the last two minutes.",
+      "Uhh, Mandar works across Python and Rust. His Python work includes FastAPI and Django backend systems and AI/ML; his Rust projects include terminal applications and systems-learning projects.",
+      "Uhh, basically... backend and systems stuff.\n\nPython.\nRust.\nFastAPI.\nDjango.\nAI things.\n\nYou know... computers doing computer things.",
+      "Oh my God.\n\nPython.\nRust.\nFastAPI.\nDjango.\nBackend systems.\nAI/ML.\n\nThat's the stack. Why are we arguing about this?",
+      "It's still Python, Rust, FastAPI, and Django, you dumb fuck.\n\nAPIs happen. Systems code happens. AI happens. Mandar makes all of it work together.\n\nThe stack hasn't magically mutated in the last two minutes.",
     ];
     return skillAnswers[Math.min(repetitionCount, skillAnswers.length - 1)] ?? skillAnswers[0];
   }
 
   // C. Projects
+  if (query.includes("fein") || query.includes("terminal music player")) {
+    return "fein is Mandar's Rust terminal music player. It has keyboard-driven playback, folder playlists, track metadata, embedded cover art, and a live spectrogram computed with Hann-windowed Goertzel bands. Audio playback runs on a dedicated thread controlled through an mpsc channel.";
+  }
+
+  if (query.includes("http-server") || query.includes("http server")) {
+    return "The Rust http-server is an educational, deliberately limited HTTP server. It parses request lines and headers, serializes HTTP/1.1 responses, serves local files, and uses a four-worker thread pool. It accepts at most two connections and does not parse request bodies.";
+  }
+
+  if (query.includes("reck") || query.includes("webhook") || query.includes("traffic inspector")) {
+    return "reck is an early Rust prototype intended as a local HTTP traffic inspector. The current handler returns a fixed response; it does not forward upstream requests or capture/display exchanges. Its Tokio listener, Hyper connections, CLI options, and capture models are implemented, but the models are not wired into the handler.";
+  }
+
+  if (
+    query.includes("rust-development") ||
+    query.includes("rust development") ||
+    query.includes("termix") ||
+    query.includes("snake")
+  ) {
+    return "Rust-Development is a collection of separate learning projects, not a configured Cargo workspace. snake is a small Macroquad grid game; termix is a rudimentary Rodio/Lofty playback experiment, separate from fein, the terminal music player.";
+  }
+
   // Deepfake project
   if (
     query.includes("deepfake") ||
@@ -205,7 +244,7 @@ export function handleLocalMortyQuery(
     query.includes("jwt") ||
     (isFollowUp && combinedContext.includes("microservice"))
   ) {
-    return "Uhh, so that's his FastAPI Microservices & Backend Systems project. It features layered router/service/schema design, JWT authentication, file uploads, and a zero-latency-overhead middleware tracking system for API analytics with PostgreSQL and SQLite.";
+    return "Uhh, so that's his FastAPI Microservices & Backend Systems project. It features layered router/service/schema design, JWT authentication, file uploads, and middleware-based API request tracking with PostgreSQL and SQLite.";
   }
 
   // Heat Sink / CFD project
@@ -236,8 +275,8 @@ export function handleLocalMortyQuery(
   // Projects list / general project question
   if (query.includes("project") || query.includes("what has he built") || query.includes("portfolio")) {
     const projAnswers = [
-      "Uhh, Mandar has built several cool projects:\n- AI Text Summarization (DistilBART + FastAPI + Docker)\n- FastAPI Microservices & Analytics (JWT + SQLAlchemy + PostgreSQL)\n- Heat Sink Optimization (ML + Django REST Framework)\n- Agentic AI System (LangGraph + Multi-LLM Benchmarks)\n- Deepfake Audio Detection (ConvNeXt Tiny + Grad-CAM)\n- Smart Kumbh Crowd Management",
-      "...okay, wait. Why am I reading you his resume? It's literally the thing we're standing inside. You could just navigate to /projects.\n\nBut fine: Text summarization with transformers, FastAPI microservices with JWT auth, an ML heat sink optimization tool, an agentic multi-LLM system with LangGraph, and audio deepfake detection.",
+      "Uhh, Mandar has built projects across Python and Rust:\n- fein, a terminal music player\n- http-server, an educational HTTP server\n- reck, an early HTTP inspector prototype\n- Rust-Development, with separate snake and termix learning projects\n- AI Text Summarization, FastAPI Microservices, Heat Sink Optimization, Agentic AI, Deepfake Audio Detection, and Smart Kumbh Crowd Management",
+      "...okay, wait. Why am I reading you his resume? It's literally the thing we're standing inside. You could just navigate to /projects.\n\nBut fine: there's a Rust terminal music player, an educational HTTP server, an unfinished HTTP inspector prototype, some separate Rust learning projects, plus his Python, backend, and AI/ML work.",
     ];
     return projAnswers[repetitionCount % projAnswers.length] ?? projAnswers[0];
   }

@@ -12,6 +12,7 @@ const mono = IBM_Plex_Mono({
   variable: "--font-mono",
   display: "swap",
 });
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -23,11 +24,12 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: "Mandar Jadhav | Linux terminal portfolio",
   description:
-    "Linux terminal for MANDAR JADHAV",
-  metadataBase: new URL("https://portfolio.local"),
+    "An interactive developer portfolio featuring Rust, Python, backend, and AI/ML projects.",
+  metadataBase: siteUrl ? new URL(siteUrl) : undefined,
   openGraph: {
     title: "Mandar Jadhav | Linux terminal portfolio",
-    description: "Linux terminal for MANDAR JADHAV",
+    description:
+      "An interactive developer portfolio featuring Rust, Python, backend, and AI/ML projects.",
     type: "website",
   },
   robots: {

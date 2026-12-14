@@ -1,7 +1,7 @@
 export const skillTree = [
   {
     name: 'programming',
-    items: ['Python', 'OOP', 'Data Structures & Algorithms'],
+    items: ['Python', 'Rust', 'OOP', 'Data Structures & Algorithms'],
   },
   {
     name: 'backend',

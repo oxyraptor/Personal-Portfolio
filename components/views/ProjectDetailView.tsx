@@ -58,6 +58,11 @@ export function ProjectDetailView({
             featured project
           </span>
         )}
+        {project.status && (
+          <span className="ml-2 mt-2 inline-block rounded border border-amber/40 px-2 py-0.5 text-xs text-amber">
+            {project.status}
+          </span>
+        )}
       </header>
 
       {/* Tech stack */}
@@ -90,6 +95,12 @@ export function ProjectDetailView({
             Solution
           </h2>
           <p>{project.solution}</p>
+        </div>
+        <div>
+          <h2 className="mb-1.5 text-xs font-medium uppercase tracking-[0.2em] text-muted">
+            Implementation
+          </h2>
+          <p>{project.contribution}</p>
         </div>
       </section>
 

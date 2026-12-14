@@ -9,7 +9,7 @@ export function ProjectsView({ onNavigate }: { onNavigate?: (path: string) => vo
           Projects
         </h1>
         <p className="mt-1 text-xs sm:text-sm text-muted">
-          {projects.length} projects — backend systems, AI/ML pipelines, applied tools.
+          {projects.length} projects — Rust, backend systems, AI/ML pipelines, and applied tools.
         </p>
       </header>
 
@@ -33,6 +33,11 @@ export function ProjectsView({ onNavigate }: { onNavigate?: (path: string) => vo
                       {project.featured && (
                         <span className="ml-2 rounded bg-cyan/10 px-1.5 py-0.5 text-[10px] sm:text-xs font-normal text-cyan">
                           featured
+                        </span>
+                      )}
+                      {project.status && (
+                        <span className="ml-2 rounded border border-amber/40 px-1.5 py-0.5 text-[10px] sm:text-xs font-normal text-amber">
+                          {project.status}
                         </span>
                       )}
                     </h2>
@@ -73,6 +78,11 @@ export function ProjectsView({ onNavigate }: { onNavigate?: (path: string) => vo
                       {project.featured && (
                         <span className="ml-2 rounded bg-cyan/10 px-1.5 py-0.5 text-[10px] sm:text-xs font-normal text-cyan">
                           featured
+                        </span>
+                      )}
+                      {project.status && (
+                        <span className="ml-2 rounded border border-amber/40 px-1.5 py-0.5 text-[10px] sm:text-xs font-normal text-amber">
+                          {project.status}
                         </span>
                       )}
                     </h2>

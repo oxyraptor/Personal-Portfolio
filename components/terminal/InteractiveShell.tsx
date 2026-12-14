@@ -486,6 +486,16 @@ function getFileContent(normPath: string, fileName: string): string | null {
       "",
       "--- SKILLS ---",
       ...skillTree.map((s) => `* ${s.name.toUpperCase()}: ${s.items.join(", ")}`),
+      "",
+      "--- PROJECTS ---",
+      ...projects.flatMap((project) =>
+        project.resumeHighlights?.length
+          ? [
+              `* ${project.name}`,
+              ...project.resumeHighlights.map((highlight) => `  - ${highlight}`),
+            ]
+          : [],
+      ),
     ].join("\n");
   }
 
