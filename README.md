@@ -16,7 +16,7 @@ This entire portfolio project was created through vibe coding; no code in this r
 
 **An interactive, terminal-inspired personal portfolio built with Next.js 14, TypeScript, Tailwind CSS, and Framer Motion.**
 
-[Source Code](https://github.com/oxyraptor/Personal-Portfolio) • [Explore Projects](#-featured-projects) • [Terminal Commands](#-terminal-command-manual) • [Contact](#-contact--connect)
+[Live Demo](https://mandar-portfolio-zeta.vercel.app/) • [Source Code](https://github.com/oxyraptor/Personal-Portfolio) • [Explore Projects](#-featured-projects) • [Terminal Commands](#-terminal-command-manual) • [Contact](#-contact--connect)
 
 </div>
 
@@ -378,8 +378,8 @@ The shell features an extensive set of built-in commands:
 **Mandar Jadhav** — Python & Rust Developer • Backend Engineer • AI/ML
 
 - 📧 **Email**: [mandarjadhav1334@gmail.com](mailto:mandarjadhav1334@gmail.com)
-- 💼 **LinkedIn**: [linkedin.com](https://www.linkedin.com/in/jadhavmandarnitin/)
-- 🐙 **GitHub**: [github.com](https://github.com/oxyraptor)
+- 💼 **LinkedIn**: [linkedin.com/in/mandar-jadhav](https://www.linkedin.com/in/jadhavmandarnitin/)
+- 🐙 **GitHub**: [github.com/mandarjadhav](https://github.com/oxyraptor)
 - 📍 **Location**: Nashik, MH, India
 
 ---
