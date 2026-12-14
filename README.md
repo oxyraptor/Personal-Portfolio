@@ -300,8 +300,8 @@ The shell features an extensive set of built-in commands:
 **Mandar Jadhav** — Python Developer • Backend Engineer • AI/ML
 
 - 📧 **Email**: [mandarjadhav1334@gmail.com](mailto:mandarjadhav1334@gmail.com)
-- 💼 **LinkedIn**: [linkedin.com/in/mandar-jadhav](https://linkedin.com/in/mandar-jadhav)
-- 🐙 **GitHub**: [github.com/mandarjadhav](https://github.com/mandarjadhav)
+- 💼 **LinkedIn**: [linkedin.com/in/mandar-jadhav](https://www.linkedin.com/in/jadhavmandarnitin/)
+- 🐙 **GitHub**: [github.com/mandarjadhav](https://github.com/oxyraptor)
 - 📍 **Location**: Nashik, MH, India
 
 ---
